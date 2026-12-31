@@ -92,7 +92,7 @@ App.ApplicationReadyMode=RegexMatch
 Console.FilterMatchRegex=\e\[(\d+;)*(\d+)?[ABCDHJKfmsu]|\e\[?[?\>\=\da-z]+
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=
-Console.AppReadyRegex=^(Loaded self-signed certificate (user\/certs\/server\.crt)|Loaded self-signed certificate (user\\certs\\server\.crt))$
+Console.AppReadyRegex=^(Loaded self-signed certificate \(user/certs/server\.crt\)|Loaded self-signed certificate \(user\\certs\\server\.crt\))$
 Console.UserJoinRegex=^$
 Console.UserLeaveRegex=^$
 Console.UserChatRegex=^$
