@@ -735,7 +735,7 @@
         "DisplayName": "SPT Version",
         "Category": "Updates",
         "Subcategory": "Server Updates:build:-1",
-        "Description": "Sets the [SPT version](https://github.com/sp-tushonka/build/releases) to install. Specify a major version such as 4.1 to install the newest 4.1.x release, or an exact version such as 4.1.5. Empty = newest 4.1.x. Update the server after changing this setting",
+        "Description": "Sets the [SPT version](https://github.com/sp-tushonka/build/releases) to install. Specify a major version such as 5.0 to install the newest 5.0.x release, or an exact version such as 5.0.1. Empty = newest 5.0.x. Update the server after changing this setting",
         "Keywords": "spt,tarkov,version",
         "FieldName": "SPTVersion",
         "InputType": "text",
@@ -743,7 +743,7 @@
         "ParamFieldName": "SPTVersion",
         "IncludeInCommandLine": false,
         "DefaultValue": "",
-        "Placeholder": "4.1.5",
+        "Placeholder": "5.0.1",
         "EnumValues": {}
     },
     {
@@ -758,7 +758,7 @@
         "ParamFieldName": "FikaVersion",
         "IncludeInCommandLine": false,
         "DefaultValue": "",
-        "Placeholder": "2.4.0",
+        "Placeholder": "3.0.0",
         "EnumValues": {}
     }
 ]
